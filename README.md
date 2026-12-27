@@ -2,7 +2,7 @@
 
 Predicts marks from daily study hours and attendance.
 
-**Live app:** (apna link yahan)
+**Live app:** https://marks-predictor-esbazrshkt5eqjjro9gr5k.streamlit.app/
 
 ## Model
 Linear Regression (scikit-learn)
